@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.0 (2026-11-01)
+
+- Version 1.3.0: installs Cloakroom 1.3.0 (an agent can't approve its own held call, switch Cloakroom off or plant a hook or MCP server; `cloakroom exposure --personal`).
+
 ## 1.2.0 (2026-11-01)
 
 - Version 1.2.0: installs Cloakroom 1.2.0 (Cursor's editor checked, Codex signed in with ChatGPT through the proxy, fewer false alarms).
