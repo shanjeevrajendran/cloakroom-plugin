@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.5.0 (2026-11-27)
+
+- Version 1.5.0: installs Cloakroom 1.5.0 (personal data at the end of long, dense output now gets the model check, faster on large files, a check too slow for the agent is withheld instead of passed). Skips plugin 1.4.0; Cloakroom 1.4.0's changes are included (no more Keychain prompt naming "python" on macOS, `cloakroom exposure --personal` reads Codex, Cursor and Gemini CLI chats).
+
 ## 1.3.0 (2026-11-01)
 
 - Version 1.3.0: installs Cloakroom 1.3.0 (an agent can't approve its own held call, switch Cloakroom off or plant a hook or MCP server; `cloakroom exposure --personal`).
