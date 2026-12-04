@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.0 (2026-12-04)
+
+- The plugin now holds only a setup command, an uninstall command and a help skill, so it can be listed in the Claude plugin directory. Nothing runs until you type `/cloakroom:setup`: Claude then asks before it installs Cloakroom 1.6.0 from PyPI and runs `cloakroom install claude`, which adds Cloakroom's hooks to your Claude Code settings. The plugin with built-in hooks stays available from this repository's main branch.
+
 ## 1.5.0 (2026-11-27)
 
 - Version 1.5.0: installs Cloakroom 1.5.0 (personal data at the end of long, dense output now gets the model check, faster on large files, a check too slow for the agent is withheld instead of passed). Skips plugin 1.4.0; Cloakroom 1.4.0's changes are included (no more Keychain prompt naming "python" on macOS, `cloakroom exposure --personal` reads Codex, Cursor and Gemini CLI chats).
