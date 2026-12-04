@@ -2,7 +2,7 @@
   "name": "cloakroom",
   "displayName": "Cloakroom",
   "version": "1.5.0",
-  "description": "Agents check their secrets at the door: secrets and PII are masked before the model sees them and restored only for local tools.",
+  "description": "Set up and learn Cloakroom, which masks API keys, passwords and personal data on your machine before your AI coding agent sees them. Nothing is installed until you type /cloakroom:setup.",
   "license": "Apache-2.0",
   "keywords": [
     "privacy",

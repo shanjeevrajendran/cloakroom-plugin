@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "cloakroom-plugin",
-  "description": "Cloakroom: names, emails, addresses and API keys are swapped for placeholders before Claude sees them, and restored locally.",
+  "description": "Set up and learn Cloakroom, which masks API keys, passwords and personal data on your machine before your AI coding agent sees them. Nothing is installed until you type /cloakroom:setup.",
   "owner": {"name": "Shanjeev Rajendran", "url": "https://github.com/shanjeevrajendran"},
   "plugins": [{"name": "cloakroom", "source": "./", "category": "security",
                "tags": ["privacy", "pii", "secrets", "redaction", "security"]}]
