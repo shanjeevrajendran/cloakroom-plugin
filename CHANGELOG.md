@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.1 (2026-12-18)
+
+- `/cloakroom:setup` now installs Cloakroom 1.6.1: fewer false alarms in everyday Claude Code work (browser tab numbers, short commit hashes and public repository addresses stay readable, plain pages on a few well-known sites open, an ordinary word once taken for a name no longer withholds later output). What was caught before is still caught.
+
 ## 1.6.0 (2026-12-04)
 
 - The plugin now holds only a setup command, an uninstall command and a help skill, so it can be listed in the Claude plugin directory. Nothing runs until you type `/cloakroom:setup`: Claude then asks before it installs Cloakroom 1.6.0 from PyPI and runs `cloakroom install claude`, which adds Cloakroom's hooks to your Claude Code settings. The plugin with built-in hooks stays available from this repository's main branch.
