@@ -15,7 +15,7 @@ Linux and Windows (PowerShell is fine for the `uv` commands).
 2. **Show the two commands and ask.** Show them exactly:
 
    ```
-   uv tool install --python 3.12 "cloakroom[model,torch,ocr]==1.6.1"
+   uv tool install --python 3.12 "cloakroom[model,torch,ocr]==1.6.2"
    ```
 
    ```
@@ -34,7 +34,7 @@ Linux and Windows (PowerShell is fine for the `uv` commands).
    leaves out reading text in pictures and scanned PDFs, and run it:
 
    ```
-   uv tool install --python 3.12 "cloakroom[model,torch]==1.6.1"
+   uv tool install --python 3.12 "cloakroom[model,torch]==1.6.2"
    ```
 
    If that fails too, go to "Rules only".
@@ -69,7 +69,7 @@ that in plain words, show the command and the setting below, and ask before goin
 1. Install the package (on an Intel Mac, add `--no-build` before the quoted name):
 
    ```
-   uv tool install --python 3.12 "cloakroom==1.6.1"
+   uv tool install --python 3.12 "cloakroom==1.6.2"
    ```
 
    If it fails, show the error and stop.

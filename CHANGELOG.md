@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.2 (2026-12-24)
+
+- `/cloakroom:setup` now installs Cloakroom 1.6.2: a held call asks you in Claude Code's own approval prompt, a page stopped only for its web address can be opened with your OK, a stopped prompt says in plain words what was found, and fewer false alarms from ordinary words, pieces of code and the Claude app's own notes. The catch: a real password that is one ordinary word is masked only where a detector finds it.
+
 ## 1.6.1 (2026-12-18)
 
 - `/cloakroom:setup` now installs Cloakroom 1.6.1: fewer false alarms in everyday Claude Code work (browser tab numbers, short commit hashes and public repository addresses stay readable, plain pages on a few well-known sites open, an ordinary word once taken for a name no longer withholds later output). What was caught before is still caught.
