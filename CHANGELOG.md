@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.7.0 (2026-12-27)
+
+- Version 1.7.0: installs Cloakroom 1.7.0 (far fewer stops while you type; files attached with `@` are masked in Claude Code; private keys after a label, cut off at either end or without their BEGIN line are masked, and no whole key is taken for an example by chance). The catch: passwords in ordinary words, email addresses, phone numbers and home addresses you type now reach the AI; `"strict_prompts": true` in `~/.cloakroom/config.json` brings the old stops back. Skips plugin 1.6.0 to 1.6.2; their changes are included. All changes: https://github.com/shanjeevrajendran/cloakroom/blob/main/CHANGELOG.md
+
 ## 1.5.0 (2026-11-27)
 
 - Version 1.5.0: installs Cloakroom 1.5.0 (personal data at the end of long, dense output now gets the model check, faster on large files, a check too slow for the agent is withheld instead of passed). Skips plugin 1.4.0; Cloakroom 1.4.0's changes are included (no more Keychain prompt naming "python" on macOS, `cloakroom exposure --personal` reads Codex, Cursor and Gemini CLI chats).

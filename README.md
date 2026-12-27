@@ -52,9 +52,9 @@ Claude Code shows a small Cloakroom panel beside the chat; `/cloakroom-panel` op
 
 Everything runs on your machine. Cloakroom reads your prompts, the output of Claude's tool calls and the files
 Claude writes, so it can mask and restore values. It sends none of it anywhere; the details are below. To remove
-everything: `/plugin uninstall cloakroom`, uninstall the program (`uv tool uninstall cloakroom` or
-`pipx uninstall cloakroom`), delete `~/.cloakroom`, and delete the `cloakroom` / `vault-key` entry from your
-system's secure store. How masking works and what it does not protect against:
+everything: `/plugin uninstall cloakroom`, run `cloakroom uninstall claude` in your own terminal (it takes out the
+setting for `@` files), uninstall the program (`uv tool uninstall cloakroom` or `pipx uninstall cloakroom`),
+delete `~/.cloakroom`, and delete the `cloakroom` / `vault-key` entry from your system's secure store. How masking works and what it does not protect against:
 [How it works](https://github.com/shanjeevrajendran/cloakroom/blob/main/docs-HOW-IT-WORKS.md#threat-model).
 Security reports: [SECURITY.md](https://github.com/shanjeevrajendran/cloakroom/blob/main/SECURITY.md).
 
