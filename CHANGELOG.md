@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.7.0 (2026-12-27)
+
+- `/cloakroom:setup` now installs Cloakroom 1.7.0: far fewer stops while you type, files attached with `@` are masked in Claude Code, and private keys after a label, cut off at either end or without their BEGIN line are masked. The catch: passwords in ordinary words, email addresses, phone numbers and home addresses you type now reach the AI; `"strict_prompts": true` in `~/.cloakroom/config.json` brings the old stops back. The help skill and the README say so too. All changes: https://github.com/shanjeevrajendran/cloakroom/blob/main/CHANGELOG.md
+
 ## 1.6.2 (2026-12-24)
 
 - `/cloakroom:setup` now installs Cloakroom 1.6.2: a held call asks you in Claude Code's own approval prompt, a page stopped only for its web address can be opened with your OK, a stopped prompt says in plain words what was found, and fewer false alarms from ordinary words, pieces of code and the Claude app's own notes. The catch: a real password that is one ordinary word is masked only where a detector finds it.

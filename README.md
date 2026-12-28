@@ -1,7 +1,9 @@
 # Cloakroom plugin (setup and help)
 
-Cloakroom masks API keys, passwords and personal data on your machine before your AI coding agent sees them, and puts
-the real values back in the files and commands the agent writes. Its docs, code and issues live at
+Cloakroom masks API keys, passwords and personal data in files and command output on your machine before your AI coding
+agent sees them, and puts the real values back in the files and commands the agent writes. It is not a filter for what
+you type: a message pauses once for a recognised high-risk secret, a card number or a US social security number, and
+other personal data you type goes through. Its docs, code and issues live at
 https://github.com/shanjeevrajendran/cloakroom
 
 ## What this plugin does
@@ -13,7 +15,8 @@ It has two commands and one skill:
 - The `cloakroom` skill answers questions about how Cloakroom works. It runs nothing.
 
 What setup changes: setup installs the `cloakroom` package from PyPI and adds Cloakroom's hooks to your Claude Code
-settings; nothing runs until you type /cloakroom:setup. Installing this plugin alone masks nothing.
+settings, with one Claude Code setting (`CLAUDE_CODE_DISABLE_FILE_MENTIONS`) so that files you attach with `@` are
+masked too; nothing runs until you type /cloakroom:setup. Installing this plugin alone masks nothing.
 
 ## Get started
 

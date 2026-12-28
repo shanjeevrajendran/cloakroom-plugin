@@ -10,8 +10,8 @@ The user typed `/cloakroom:uninstall`. Speak in plain words.
 Cloakroom refuses to be switched off from an agent's shell, so the user types these commands themselves. Do not run
 them, do not edit the settings file for them, and do not look for another way around the refusal.
 
-1. **Ask first.** Say that this takes Cloakroom's hooks out of their Claude Code settings, and that Cloakroom then no
-   longer masks anything in Claude Code. Ask whether to go on. If the answer is not yes, stop.
+1. **Ask first.** Say that this takes Cloakroom's hooks, and the setting it added for files attached with `@`,
+   out of their Claude Code settings, and that Cloakroom then no longer masks anything in Claude Code. Ask whether to go on. If the answer is not yes, stop.
 
 2. **Remove the hooks.** Ask them to open their own terminal (on Windows: PowerShell, cmd or Windows Terminal) and
    run:

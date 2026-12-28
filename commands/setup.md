@@ -15,7 +15,7 @@ Linux and Windows (PowerShell is fine for the `uv` commands).
 2. **Show the two commands and ask.** Show them exactly:
 
    ```
-   uv tool install --python 3.12 "cloakroom[model,torch,ocr]==1.6.2"
+   uv tool install --python 3.12 "cloakroom[model,torch,ocr]==1.7.0"
    ```
 
    ```
@@ -23,9 +23,11 @@ Linux and Windows (PowerShell is fine for the `uv` commands).
    ```
 
    Say that the first installs the `cloakroom` package from PyPI, and the second adds Cloakroom's hooks to the user's
-   Claude Code settings (`~/.claude/settings.json`). Say that the download is large: the package brings the parts that
-   run a detection model, and the model itself is downloaded too. Ask whether to go on. Run nothing unless the user
-   says yes.
+   Claude Code settings (`~/.claude/settings.json`) and turns on one Claude Code setting there,
+   `CLAUDE_CODE_DISABLE_FILE_MENTIONS`, so that Claude reads files attached with `@` through its own tool and Cloakroom
+   can mask them. A picture attached with `@` is then read as text; a pasted picture still shows. Say that the download
+   is large: the package brings the parts that run a detection model, and the model itself is downloaded too. Ask
+   whether to go on. Run nothing unless the user says yes.
 
    On an Intel Mac (`uname -sm` says `Darwin x86_64`) the model cannot run. Do not show the first command above: go to
    "Rules only" below.
@@ -34,7 +36,7 @@ Linux and Windows (PowerShell is fine for the `uv` commands).
    leaves out reading text in pictures and scanned PDFs, and run it:
 
    ```
-   uv tool install --python 3.12 "cloakroom[model,torch]==1.6.2"
+   uv tool install --python 3.12 "cloakroom[model,torch]==1.7.0"
    ```
 
    If that fails too, go to "Rules only".
@@ -69,7 +71,7 @@ that in plain words, show the command and the setting below, and ask before goin
 1. Install the package (on an Intel Mac, add `--no-build` before the quoted name):
 
    ```
-   uv tool install --python 3.12 "cloakroom==1.6.2"
+   uv tool install --python 3.12 "cloakroom==1.7.0"
    ```
 
    If it fails, show the error and stop.

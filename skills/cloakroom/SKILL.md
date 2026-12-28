@@ -23,7 +23,13 @@ Cursor. It is free and open source.
   placeholder such as `PII_SECRET_1`, which stays the same for the session.
 - The pairs are kept in an encrypted vault on the user's machine, with its key in the system's key store.
 - In writes and commands, placeholders get their real values back just before they run.
-- A prompt the user types is stopped, not rewritten, and a safe copy is offered.
+- A message the user types can't be masked. It pauses once for a recognised high-risk secret (a live key or token in a
+  known format, a private key, a password inside a link), a card number or a US social security number. Sending the same
+  message again within 10 minutes lets it go.
+- Passwords in ordinary words, email addresses, phone numbers and home addresses the user types go through. To stop on
+  everything private, put `"strict_prompts": true` in `~/.cloakroom/config.json`.
+- Files attached with `@` in Claude Code are read through Claude's own tool, so they are masked (Claude Code 2.1.299 or
+  later).
 - If Cloakroom can't check something, it holds it instead of letting it through.
 - Nothing leaves the machine except the one-time model download.
 
@@ -49,6 +55,7 @@ All commands: https://cloakroom.sh/commands. Settings: https://cloakroom.sh/sett
 
 - It is not a sandbox. It stops accidental leaks and contains prompt injection, but does not prevent it.
 - Not everything has a hook, for example Cursor's Tab completion and the vendors' own server-side web search.
-- Typed prompts are stopped, not rewritten.
+- It is not a filter for what the user types: see "Masking".
+- `CLAUDE.md` and other instruction files that Claude Code loads by itself are warned about, not masked.
 
 Every gap, with the reason: https://github.com/shanjeevrajendran/cloakroom/blob/main/docs-LIMITS.md

@@ -1,8 +1,8 @@
 {
   "name": "cloakroom",
   "displayName": "Cloakroom",
-  "version": "1.6.2",
-  "description": "Set up and learn Cloakroom, which masks API keys, passwords and personal data on your machine before your AI coding agent sees them. Nothing is installed until you type /cloakroom:setup.",
+  "version": "1.7.0",
+  "description": "Set up and learn Cloakroom, which masks API keys, passwords and personal data in files and command output on your machine before your AI coding agent sees them. Nothing is installed until you type /cloakroom:setup.",
   "license": "Apache-2.0",
   "keywords": [
     "privacy",
