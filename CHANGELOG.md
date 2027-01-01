@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.7.2 (2027-01-01)
+
+- Version 1.7.2: installs Cloakroom 1.7.2 (one word or file path misread as private is masked only where it was found, no longer everywhere it repeats; a folder after `PWD=` is no longer read as a password; a few product names are no longer masked as a person). The catch: a real password that is a common small word, or a plain path, stays readable where it stands again without its label. All changes: https://github.com/shanjeevrajendran/cloakroom/blob/main/CHANGELOG.md
+
 ## 1.7.1 (2027-01-01)
 
 - Version 1.7.1: installs Cloakroom 1.7.1 (far fewer false alarms in what the agent sends; an output is no longer withheld whole when one piece of it can be masked; the short last line of a cut-off private key no longer stays readable after a file name or a line number). The catch: what only the local model takes for private data no longer stops a call that goes out, except in a web address that is opened, so a real name, home address, phone number, account number or password that no rule recognises can go out in a search, a message or a connector call. Keys and card numbers the rules recognise, and your always-mask list, still stop. All changes: https://github.com/shanjeevrajendran/cloakroom/blob/main/CHANGELOG.md
