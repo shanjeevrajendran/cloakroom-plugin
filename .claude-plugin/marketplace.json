@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "cloakroom-plugin",
-  "description": "Set up and learn Cloakroom, which masks API keys, passwords and personal data in files and command output on your machine before your AI coding agent sees them. Nothing is installed until you type /cloakroom:setup.",
+  "description": "Set up and learn Cloakroom, which masks API keys, passwords and personal data in files and command output on your machine before your AI coding agent sees them. The plugin installs nothing itself: /cloakroom:setup shows you the commands to type.",
   "owner": {"name": "Shanjeev Rajendran", "url": "https://github.com/shanjeevrajendran"},
   "plugins": [{"name": "cloakroom", "source": "./", "category": "security",
                "tags": ["privacy", "pii", "secrets", "redaction", "security"]}]

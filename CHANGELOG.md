@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.7.1 (2027-01-01)
+
+- `/cloakroom:setup` now sets up Cloakroom 1.7.1, and you type the install commands in your own terminal; Claude runs none of them. New in Cloakroom 1.7.1: far fewer false alarms in what Claude sends out, and an output is no longer withheld whole when only one piece of it needs masking. The catch: a name, address, phone number, account number or password that only the detection model suspects can now go out in a search, a message or a connector call without a question; in a web address that Claude opens it still stops. Keys and card numbers the rules recognise, and your always-mask list, still stop. The help skill and the README say so too. All changes: https://github.com/shanjeevrajendran/cloakroom/blob/main/CHANGELOG.md
+
 ## 1.7.0 (2026-12-27)
 
 - `/cloakroom:setup` now installs Cloakroom 1.7.0: far fewer stops while you type, files attached with `@` are masked in Claude Code, and private keys after a label, cut off at either end or without their BEGIN line are masked. The catch: passwords in ordinary words, email addresses, phone numbers and home addresses you type now reach the AI; `"strict_prompts": true` in `~/.cloakroom/config.json` brings the old stops back. The help skill and the README say so too. All changes: https://github.com/shanjeevrajendran/cloakroom/blob/main/CHANGELOG.md

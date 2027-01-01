@@ -31,7 +31,20 @@ Cursor. It is free and open source.
 - Files attached with `@` in Claude Code are read through Claude's own tool, so they are masked (Claude Code 2.1.299 or
   later).
 - If Cloakroom can't check something, it holds it instead of letting it through.
-- Nothing leaves the machine except the one-time model download.
+- Cloakroom itself sends none of the user's data anywhere. Its only network use is downloading the package and, once, the
+  model.
+
+## What Claude sends out
+
+Cloakroom also checks Claude's searches, messages, connector calls and the web addresses it opens.
+
+- A key, a card number or a US social security number that a fixed rule recognises is refused every time.
+- Other private data a rule finds, such as an email address, a value seen earlier in the session, and anything on the
+  user's always-mask list wait for the user's yes.
+- What only the detection model suspects goes out without a question, and Cloakroom's log notes it without the value. That
+  can be a real name, home address, phone number, account number or unusual password. In a web address that Claude opens,
+  such a guess still stops the call.
+- To be sure a certain word never goes out without a yes, the user puts it on their always-mask list.
 
 ## Commands the user can type
 
@@ -56,6 +69,7 @@ All commands: https://cloakroom.sh/commands. Settings: https://cloakroom.sh/sett
 - It is not a sandbox. It stops accidental leaks and contains prompt injection, but does not prevent it.
 - Not everything has a hook, for example Cursor's Tab completion and the vendors' own server-side web search.
 - It is not a filter for what the user types: see "Masking".
+- Private data that no fixed rule recognises can go out in a search or a message: see "What Claude sends out".
 - `CLAUDE.md` and other instruction files that Claude Code loads by itself are warned about, not masked.
 
 Every gap, with the reason: https://github.com/shanjeevrajendran/cloakroom/blob/main/docs-LIMITS.md
