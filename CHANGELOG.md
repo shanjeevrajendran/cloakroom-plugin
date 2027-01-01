@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.7.1 (2027-01-01)
+
+- Version 1.7.1: installs Cloakroom 1.7.1 (far fewer false alarms in what the agent sends; an output is no longer withheld whole when one piece of it can be masked; the short last line of a cut-off private key no longer stays readable after a file name or a line number). The catch: what only the local model takes for private data no longer stops a call that goes out, except in a web address that is opened, so a real name, home address, phone number, account number or password that no rule recognises can go out in a search, a message or a connector call. Keys and card numbers the rules recognise, and your always-mask list, still stop. All changes: https://github.com/shanjeevrajendran/cloakroom/blob/main/CHANGELOG.md
+
 ## 1.7.0 (2026-12-27)
 
 - Version 1.7.0: installs Cloakroom 1.7.0 (far fewer stops while you type; files attached with `@` are masked in Claude Code; private keys after a label, cut off at either end or without their BEGIN line are masked, and no whole key is taken for an example by chance). The catch: passwords in ordinary words, email addresses, phone numbers and home addresses you type now reach the AI; `"strict_prompts": true` in `~/.cloakroom/config.json` brings the old stops back. Skips plugin 1.6.0 to 1.6.2; their changes are included. All changes: https://github.com/shanjeevrajendran/cloakroom/blob/main/CHANGELOG.md
